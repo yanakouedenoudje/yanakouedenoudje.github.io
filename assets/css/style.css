@@ -642,3 +642,25 @@ main{ padding:40px 0 100px; }
   letter-spacing:.04em; cursor:pointer; flex-shrink:0;
 }
 .lang-toggle:hover{ border-color:var(--blue); }
+
+/* --------------------------------------------------------------------------
+   RECOMMANDATIONS (accueil) — deux cartes : lettre + bouton Ouvrir
+   -------------------------------------------------------------------------- */
+.reco-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; max-width:980px; margin:0 auto; }
+.reco-card{ background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:22px; display:flex; flex-direction:column; }
+.reco-head{ display:flex; align-items:center; gap:14px; margin-bottom:14px; }
+.reco-avatar{ width:46px; height:46px; border-radius:50%; background:rgba(79,124,255,.15); color:var(--blue); display:flex; align-items:center; justify-content:center; font-weight:600; font-size:.95rem; flex-shrink:0; }
+.reco-name{ font-weight:600; margin:0; }
+.reco-role{ font-size:.85rem; color:var(--muted); margin:2px 0 0; }
+.reco-chips{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+.reco-chip{ font-size:.78rem; font-weight:600; padding:4px 10px; border-radius:999px; border:1px solid var(--blue); color:var(--blue); }
+.reco-text{ color:var(--muted); font-size:.92rem; line-height:1.6; margin:0 0 16px; flex:1; }
+.reco-foot{ display:flex; align-items:center; justify-content:space-between; gap:10px; border-top:1px solid var(--line); padding-top:14px; }
+.reco-date{ font-size:.82rem; color:var(--muted); }
+
+/* Barre de menu : 7 liens, on resserre et on masque le bouton Contact en double entre 901 et 1250px */
+@media (max-width: 1250px) and (min-width: 901px){
+  .nav-links{ gap:2px; }
+  .nav-links a{ padding:8px 10px; font-size:0.86rem; }
+  .nav-cta{ display:none; }
+}
