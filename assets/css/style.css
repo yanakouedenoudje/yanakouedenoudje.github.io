@@ -664,3 +664,6 @@ main{ padding:40px 0 100px; }
   .nav-links a{ padding:8px 10px; font-size:0.86rem; }
   .nav-cta{ display:none; }
 }
+
+/* Lien vers la page Avis sous l'aperçu de l'accueil */
+.reco-more{ text-align:center; margin-top:24px; }
